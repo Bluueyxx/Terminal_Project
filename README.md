@@ -17,6 +17,7 @@ I'll be using VS Code and Claude AI to code up a game using python to understand
 
 <h2>Learning</h2>
 <p>So far I have learnt how to move parts within the css code to the correct places I want them while also understanding how it works.</p>
+<p>After my friend had tested the project v.3 he ran me through some commands and showed me more within the terminal, teaching me the 'rm' command and the risk behind it. He also taught me how to rename files using the 'mv' command.</p>
 
 <h2>Feedback</h2>
 <h3>First Person Tested</h3>
