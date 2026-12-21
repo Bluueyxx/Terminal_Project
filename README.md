@@ -1,5 +1,5 @@
 # Terminal_Project
-I'll be using VS Code and Claude AI to code up a game using python to understand and learn how to use the terminal like a beginner pentester. I will involve hints and different methods.
+I'll be using VS Code and Claude AI to code up a game using python to understand and learn how to use the terminal like a beginner pentester. I will involve hints and different methods. For extra information and to download the code file check the website I made for this project at https://bluueyxx.github.io/PenTest-Site/index.html 
 
 <h1>Roadmap</h1>
 <img width="545" height="205" alt="Screenshot 2026-12-20 191448" src="https://github.com/user-attachments/assets/5d7126d7-2217-43dd-9100-48bbb8f882b5" />
