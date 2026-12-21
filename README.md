@@ -8,7 +8,7 @@ I'll be using VS Code and Claude AI to code up a game using python to understand
 <img width="1217" height="672" alt="Screenshot 2026-12-20 191819" src="https://github.com/user-attachments/assets/0452a673-dd89-48c8-b7e7-e5edfa873d72" />
 <p>To start with I have coded some basic programming code on VS Code with knowledge that I have gained from doing a Udemy short course called '100 Days of Code'. Every code based prototype after this I will be using Claude AI to code them. I have put my code into a Claude Project to make it easier and trackable, also I'm not using this project to learn and understand more into python and coding. I have put my prompts with my code into Claude stating to make sure there are 2 hints per mission, with the second hint almost giving the answer. Another reason to why I'm using Claude to code the game is for when I get stuck or have any questions to delve deeper into the whats and whys, it will help me learn and understand this project better.</p>
 
-<h1>Terminal Testing</h1>
+<h1>Terminal Testing v.1</h1>
 <img width="521" height="521" alt="Screenshot 2026-12-20 203700" src="https://github.com/user-attachments/assets/5e94e070-59e6-433f-bbaa-d48c3353404b" />
 <p>I have checked that the game loads and the first prototype works correctly, which it does.</p>
 
@@ -20,4 +20,4 @@ I'll be using VS Code and Claude AI to code up a game using python to understand
 
 <h2>Feedback</h2>
 <h3>First Person Tested</h3>
-<p>I had a friend in mid Dec 2026, who is well diverse within coding and terminal use who has giving feedback based on not having a history command. He also insisted make a prompt to bring back the mission log so users don't need to scroll up.</p>
+<p>I had a friend in mid Dec 2026 test v.3, who is well diverse within coding and terminal use who has giving feedback based on not having a history command. He also insisted make a prompt to bring back the mission log so users don't need to scroll up.</p>
