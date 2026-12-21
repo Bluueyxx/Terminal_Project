@@ -16,4 +16,4 @@ I'll be using VS Code and Claude AI to code up a game using python to understand
 <p>At this current time Dec 2026 I am doing a tafe course for a Cert III in IT and within that I learnt how to make a website using VS Code, html & css. I copied and pasted the whole website file into a new project to also make it easier to track my stuff within this project. I have changed it all up but used the base of the website.</p>
 
 <h2>Learning</h2>
-<p>So far I have learnt a how to move parts within the css code to the correct places I want them while also understanding how it works.</p>
+<p>So far I have learnt how to move parts within the css code to the correct places I want them while also understanding how it works.</p>
