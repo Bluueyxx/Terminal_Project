@@ -17,3 +17,7 @@ I'll be using VS Code and Claude AI to code up a game using python to understand
 
 <h2>Learning</h2>
 <p>So far I have learnt how to move parts within the css code to the correct places I want them while also understanding how it works.</p>
+
+<h2>Feedback</h2>
+<h3>First Person Tested</h3>
+<p>I had a friend who is well diverse within coding and terminal use who has giving feedback based on not having a history command. He also insisted make a prompt to bring back the mission log so users don't need to scroll up.</p>
